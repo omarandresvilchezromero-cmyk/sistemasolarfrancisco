@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema Solar Completo</title>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    background:#000;
+    background-image:url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* ENCABEZADO */
+
+header{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,8,20,0.85);
+}
+
+header h1{
+    color:yellow;
+    font-size:45px;
+}
+
+/* MENÚ */
+
+nav{
+    background:rgba(0,53,102,0.9);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    overflow-x:auto;
+    white-space:nowrap;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    display:inline-block;
+    color:white;
+    text-decoration:none;
+    margin:5px;
+    padding:10px 15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#001d3d;
+    color:yellow;
+}
+
+nav::-webkit-scrollbar{
+    height:8px;
+}
+
+nav::-webkit-scrollbar-thumb{
+    background:#ffd60a;
+    border-radius:10px;
+}
+
+/* CONTENIDO */
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.tarjeta{
+    background:rgba(0,0,0,0.75);
+    margin:25px 0;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px #00b4d8;
+    text-align:center;
+}
+
+.tarjeta h2{
+    color:#ffd60a;
+}
+
+.tarjeta img{
+    width:100%;
+    max-width:350px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background:#ffd60a;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:orange;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    max-width:400px;
+    margin:auto;
+    gap:10px;
+}
+
+input{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    background:rgba(0,8,20,0.85);
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:30px;
+}
+
+.tarjeta img{
+    width:90%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌌 SISTEMA SOLAR 🌌</h1>
+    <p>Explora el Sol y los ocho planetas del Sistema Solar</p>
+</header>
+
+<nav>
+
+<a href="#sol">☀️ Sol</a>
+<a href="#mercurio">🪐 Mercurio</a>
+<a href="#venus">🪐 Venus</a>
+<a href="#tierra">🌍 Tierra</a>
+<a href="#marte">🔴 Marte</a>
+<a href="#jupiter">🟠 Júpiter</a>
+<a href="#saturno">💍 Saturno</a>
+<a href="#urano">🔵 Urano</a>
+<a href="#neptuno">🔵 Neptuno</a>
+<a href="#registro">📝 Registro</a>
+
+</nav>
+
+<div class="contenedor">
+
+<div class="tarjeta" id="sol">
+<h2>☀️ EL SOL</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg" alt="Sol">
+<p>El Sol es la estrella central del Sistema Solar y proporciona energía a todos los planetas.</p>
+<button onclick="datoSol()">Dato Curioso</button>
+</div>
+
+<div class="tarjeta" id="mercurio">
+<h2>🪐 MERCURIO</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg" alt="Mercurio">
+<p>Es el planeta más cercano al Sol y el más pequeño del Sistema Solar.</p>
+</div>
+
+<div class="tarjeta" id="venus">
+<h2>🪐 VENUS</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" alt="Venus">
+<p>Venus es el planeta más caliente debido a su atmósfera.</p>
+</div>
+
+<div class="tarjeta" id="tierra">
+<h2>🌍 TIERRA</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Tierra">
+<p>La Tierra es el único planeta conocido que alberga vida.</p>
+</div>
+
+<div class="tarjeta" id="marte">
+<h2>🔴 MARTE</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Marte">
+<p>Marte es conocido como el planeta rojo.</p>
+</div>
+
+<div class="tarjeta" id="jupiter">
+<h2>🟠 JÚPITER</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Júpiter">
+<p>Es el planeta más grande del Sistema Solar.</p>
+</div>
+
+<div class="tarjeta" id="saturno">
+<h2>💍 SATURNO</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturno">
+<p>Saturno destaca por sus impresionantes anillos.</p>
+</div>
+
+<div class="tarjeta" id="urano">
+<h2>🔵 URANO</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" alt="Urano">
+<p>Urano gira inclinado casi de lado.</p>
+</div>
+
+<div class="tarjeta" id="neptuno">
+<h2>🔵 NEPTUNO</h2>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg" alt="Neptuno">
+<p>Neptuno es el planeta más lejano del Sol.</p>
+</div>
+
+<div class="tarjeta" id="registro">
+
+<h2>📝 REGISTRO DE VISITANTES</h2>
+
+<form action="guardar.php" method="POST" onsubmit="return validarFormulario()">
+
+<input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre">
+
+<input type="email" id="correo" name="correo" placeholder="Ingrese su correo">
+
+<button type="submit">Guardar Datos</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Sistema Solar - Proyecto Web</p>
+</footer>
+
+<script>
+
+function datoSol(){
+    alert("El Sol contiene aproximadamente el 99.8% de toda la masa del Sistema Solar.");
+}
+
+function validarFormulario(){
+
+    let nombre=document.getElementById("nombre").value;
+    let correo=document.getElementById("correo").value;
+
+    if(nombre=="" || correo==""){
+        alert("Debe completar todos los campos.");
+        return false;
+    }
+
+    alert("Datos enviados correctamente.");
+    return true;
+}
+
+</script>
+
+</body>
+</html>
